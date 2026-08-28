@@ -75,6 +75,7 @@ Comprehensive documentation is available:
 
 | Document | Purpose |
 |----------|---------|
+| [📚 Learning Guide](./LEARNING_GUIDE.md) | **START HERE:** Tools setup, learning resources, and practice projects for beginners |
 | [Architecture](./ARCHITECTURE.md) | System design & component structure |
 | [System Design](./SYSTEM_DESIGN.md) | Detailed technical specifications |
 | [Code Standards](./CODE_STANDARDS.md) | Coding conventions & best practices |
